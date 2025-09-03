@@ -1,0 +1,100 @@
+@charset "utf-8" ;
+
+.customers {
+    text-align: left;
+    margin: 0 auto 20px;
+    max-width: 375px;
+    /* padding: 40px 40px 80px; */
+}
+
+.label {
+    color: red;
+    padding-left: 4px;
+}
+
+label {
+    display: block;
+}
+
+.customers {
+    font-size: 12px;
+    padding-top: 20px;
+}
+
+.customers input[type="text"],input[type="address"],input[type="mail"], input[type="password"] {
+    width: 100%;
+    border: 1px solid #7F5539;
+    background-color: #fff;
+    margin: 8px 0 20px;
+    height: 20px;
+}
+
+.customers input[type="text"]{
+    color: #000;
+}
+
+.customers input[type="submit"] {
+    font-size: 16px;
+    display: flex;
+    height: 48px;
+    align-items: center;
+    justify-content: center;
+    margin: 40px auto 0;
+}
+
+.caution {
+    color: red;
+    font-size: 8px;
+    line-height: 8px;
+}
+
+.postcode { 
+    display: flex;
+    width: 60px;
+}
+
+.confirmBox {
+    padding: 20px 40px 80px;
+}
+
+.confirm {
+    height: 20px;
+    line-height: 20px;
+    border-left: 1px solid #7F5539;
+    margin: 8px 0 20px;
+    padding-left: 4px ;
+    color: #000;
+}
+
+.erroeMessage {
+    color: red;
+    font-weight: bold;
+    margin: 8px 0;
+}
+
+.error {
+    text-align: left;
+}
+
+
+@media screen and (min-width: 768px) {
+
+.caution {
+    font-size: 12px;
+    line-height: 12px;
+}
+
+.customers {
+    font-size: 18px;
+}
+
+.customers input[type="text"], input[type="address"], input[type="mail"], input[type="password"]{
+    height: 30px;
+ }
+
+.error {
+    padding-left: 80px;
+    text-align: left;
+}
+
+}

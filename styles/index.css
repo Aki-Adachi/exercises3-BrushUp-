@@ -1,0 +1,116 @@
+main img {
+object-fit: contain;
+width: 100%;
+}
+
+.section1 {
+    padding: 20px;
+}
+
+.introduction {
+    display: flex;
+    justify-content: space-evenly;
+    margin-bottom: 20px;
+}
+
+.introduction img {
+    height: auto;
+    max-width: 157.5px;
+}
+
+.section2 {
+    background: url(../images/introduction.png) no-repeat center center/cover;
+    height: 568px;
+    color: #fff;
+    text-align: center;
+    padding-top: 100px;
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+h2 {
+    margin: 60px auto 12px;
+}
+
+.section3 {
+    margin: 0 auto;
+    padding: 20px 0 0px;
+}
+
+h3 {
+    height: 44px;
+    line-height: 44px;
+    margin: 0 auto 80px;
+}
+
+.banner  img {
+    display: block;
+    max-width: 335px;
+    margin: 0 auto;
+
+}
+
+.donutsLife {
+    display: block;
+    margin-left: 20px;
+}
+
+/* .ranking{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    max-width: 620px;
+    margin: 0 auto;
+}
+
+.rankingArticle {
+    max-width: 157.5px;
+    text-align: left;
+    margin-bottom: 80px;
+} */
+
+
+
+@media screen and (min-width: 768px)
+{
+
+.section1 {
+    padding: 80px;
+    margin: 0 auto;
+}
+
+.introduction {
+    margin-bottom: 80px;
+}
+
+.introduction img {
+    height: auto;
+    max-width: 480px;
+}
+
+.banner img{
+    max-width: 1040px;
+}
+
+.donutsLife {
+    margin-left: 80px;
+}
+
+section3 {
+    padding: 80px 60px 120px;
+}
+
+h3 {
+    height: 72px;
+    margin-bottom: 120px;
+}
+
+/* .ranking {
+    max-width: 1200px;
+    margin-bottom: 40px;
+} */
+
+
+}

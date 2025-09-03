@@ -1,0 +1,66 @@
+@charset "UTF-8";
+
+.lowerPage {
+    font-size: 12px;
+}
+
+h5 {
+    margin: 20px auto;
+}
+
+.confirmItem {
+    max-width: 335px;
+    padding: 12px 4px;
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 auto 20px;
+    text-align: left;
+    border-top: 1px solid #F7D1CD;
+    border-bottom: 1px solid #F7D1CD;
+}
+
+dt {
+    width: 50px;
+    font-weight: normal;
+}
+
+dd {
+    width: 275px;
+    border-left: 1px solid #F7D1CD;
+    padding-left: 12px;
+    margin-bottom: 8px;
+    color: #000;
+}
+
+.total {
+    font-weight: bold;
+}
+
+.memberRegistration {
+    display: block;
+    margin-top: 20px;
+}
+
+@media screen and (min-width: 768px)
+{
+
+.lowerPage {
+    font-size: 24px;
+}
+
+.confirmItem {
+    max-width: 1040px;
+    padding: 40px 0;
+    margin: 0 auto 20px;
+}
+
+dt {
+    width: 20%;
+}
+
+dd {
+    width: 70%;
+}
+
+
+}

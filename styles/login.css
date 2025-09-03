@@ -1,0 +1,24 @@
+@charset "UTF-8";
+
+input[type="mail"],input[type="password"] {
+    width: 100%;
+    border: 1px solid #7F5539;
+    background-color: #fff;
+    margin: 8px 0 20px;
+}
+
+.login input[type="submit"] {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@media screen and (min-width: 768px)
+{
+
+input[type="mail"], input[type="password"] {
+    max-width: 500px;
+    width: 80%;
+}
+
+}
